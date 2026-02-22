@@ -1,0 +1,13 @@
+/* Hide entire articles containing video players */
+body.cleanx-enabled article:has([data-testid="videoPlayer"]),
+body.cleanx-enabled article:has([data-testid="videoComponent"]),
+body.cleanx-enabled article:has(video) {
+  display: none !important;
+}
+
+/* Hide video containers within tweets */
+body.cleanx-enabled [data-testid="tweet"] div:has([data-testid="videoPlayer"]),
+body.cleanx-enabled [data-testid="tweet"] div:has([data-testid="videoComponent"]),
+body.cleanx-enabled [data-testid="tweet"] div:has(video) {
+  display: none !important;
+}
